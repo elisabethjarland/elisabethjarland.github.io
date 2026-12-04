@@ -162,7 +162,7 @@
     el.innerHTML = `
       <div class="mx-auto flex max-w-4xl items-start gap-3 px-4 py-3" role="status">
         <span class="mt-1 inline-flex h-2.5 w-2.5 shrink-0 rounded-full ${viktig ? 'bg-white animate-pulse' : 'bg-signal'}"></span>
-        <div class="flex-1 text-sm"><strong class="font-bold">${viktig ? 'Live varsel: ' : ''}${esc(v.tittel)}.</strong> ${esc(v.tekst)}</div>
+        <div class="flex-1 text-sm"><strong class="font-bold">${esc(v.tittel)}.</strong> ${esc(v.tekst)}</div>
         <button type="button" aria-label="Lukk varsel" class="-mr-1 rounded p-1 text-lg leading-none opacity-70 hover:opacity-100">&times;</button>
       </div>`;
     el.querySelector('button').onclick = () => { lagre.set('varsel-lukket', v.id); el.remove(); };
