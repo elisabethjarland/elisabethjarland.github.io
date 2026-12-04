@@ -26,7 +26,7 @@ window.SAMLING = {
     id: "2026-12-04-i-gang",
     nivå: "viktig", // "info" (blå) eller "viktig" (oransje)
     tittel: "Samlingen er i gang – hjertelig velkommen til Beitostølen",
-    tekst: "Vi gleder oss til en flott helg med hele TRY-familien ❄️⛷️ All informasjon underveis kommer i Spond-arrangementet – følg med der."
+    tekst: "Vi gleder oss til en flott helg med hele TRY-familien ❄️⛷️ All informasjon underveis kommer i Spond."
   },
 
   // ---------- NØKKELINFO (kortene under toppen) ----------
