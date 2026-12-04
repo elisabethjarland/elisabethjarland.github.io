@@ -66,7 +66,7 @@ window.SAMLING = {
       { tid: "15:30", tittel: "Fellesbilde", tekst: "Tradisjonsrikt og obligatorisk! Oppmøte på skistadion. Ta på TRY-klær.", type: "felles" },
       { tid: "15:45", tittel: "Felles stafett", tekst: "Alle gruppene sammen på skistadion.", type: "felles" },
       { tid: "16:15", tittel: "Skitrening i aldersgrupper", tekst: "Kan også tas før fellesøkta for dem som ønsker det.", type: "trening" },
-      { tid: "18:00", tittel: "Felles middag på Lodge900", tekst: "Pizza og pasta for alle, servering kl. 18:00. Vi anbefaler alle å gå – det er begrenset med parkeringsplasser. Det blir to serveringssteder, og alle som har meldt inn allergier, får maten på eget bord. Drikke kjøper hver familie selv. Etter maten blir det underholdning i egen del av lokalet. Lodge900 ligger i Beitostølen sentrum, over Velkomstsenteret.", type: "mat" }
+      { tid: "18:00", tittel: "Felles middag på Lodge900", tekst: "Pizza og pasta for alle, servering kl. 18:00. Vi anbefaler alle å gå – det er begrenset med parkeringsplasser. Det blir to serveringssteder, og alle som har meldt inn allergier, får maten på eget bord. Det settes ut vann på bordene – vil man ha noe annet å drikke, kjøper man det selv. Etter maten blir det underholdning i egen del av lokalet. Lodge900 ligger i Beitostølen sentrum, over Velkomstsenteret.", type: "mat" }
     ],
     Søndag: [
       { tid: "09:30–11:00", tittel: "Skitrening i aldersgrupper", tekst: "Siste økt. Diplom til alle utøvere som avslutning.", type: "trening" },
@@ -99,7 +99,7 @@ window.SAMLING = {
   måltider: [
     { når: "Fredag kveld", hva: "Middag på hytta eller på veien opp – hver familie ordner selv." },
     { når: "Frokost og lunsj", hva: "Lages på hytta. Husk matpakke/niste og drikke til øktene." },
-    { når: "Lørdag 18:00", hva: "Felles middag med pizza og pasta på Lodge900 i sentrum. Gå dit – begrenset med parkering. To serveringssteder, og maten til dem som har meldt inn allergier, står på eget bord. Drikke kjøpes selv." },
+    { når: "Lørdag 18:00", hva: "Felles middag med pizza og pasta på Lodge900 i sentrum. Gå dit – begrenset med parkering. To serveringssteder, og maten til dem som har meldt inn allergier, står på eget bord. Vann på bordene – annen drikke kjøpes selv." },
     { når: "Søndag", hva: "Frokost på hytta, niste til hjemturen." }
   ],
 
@@ -142,7 +142,7 @@ window.SAMLING = {
     { spm: "Hvor henter vi nøkkelen?", svar: "Det avhenger av hvor dere bor – se «Hytter». Hvilken hytte dere har fått, står i hyttefordelingen i Spond." },
     { spm: "Må vi ta med sengetøy?", svar: "Ja. Alle hyttene har dyne og pute, men dere må ta med dynetrekk, putevar, laken og håndkle. Har dere glemt det, kan det leies i resepsjonen (100 kr per sett, håndkle 10 kr). Sluttrengjøring er inkludert." },
     { spm: "Når må vi sjekke ut?", svar: "Knuts Hyttegrend: senest kl. 14:00. Bitigrenda: senest kl. 11:00. Ta gjerne med bagasjen i bilen før søndagsøkta." },
-    { spm: "Hvor er lørdagsmiddagen?", svar: "På Lodge900 i Beitostølen sentrum (over Velkomstsenteret). Servering kl. 18:00 med pizza og pasta, og underholdning etter maten. Gå gjerne – det er begrenset med parkeringsplasser. Det blir to serveringssteder, og alle som har meldt inn allergier, får maten på eget bord. Drikke er ikke inkludert og kjøpes selv." },
+    { spm: "Hvor er lørdagsmiddagen?", svar: "På Lodge900 i Beitostølen sentrum (over Velkomstsenteret). Servering kl. 18:00 med pizza og pasta, og underholdning etter maten. Gå gjerne – det er begrenset med parkeringsplasser. Det blir to serveringssteder, og alle som har meldt inn allergier, får maten på eget bord. Det settes ut vann på bordene – vil man ha noe annet å drikke, kjøper man det selv." },
     { spm: "Hvordan melder vi fra om allergier?", svar: "I påmeldingen. Gi beskjed til Lissie om noe endrer seg." },
     { spm: "Brukes bildene fra samlingen?", svar: "TRY ønsker å bruke fellesbildet på hjemmesiden og i sosiale medier. Si fra til Lissie om dere ikke ønsker det." },
     { spm: "Hva gjør de yngste?", svar: "TRY-trenerne har treningsopplegg fra 3. klasse. 1. og 2. klasse får skileik på stadion." },
