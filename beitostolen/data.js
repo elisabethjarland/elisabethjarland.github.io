@@ -33,7 +33,7 @@ window.SAMLING = {
   nøkkelinfo: [
     { etikett: "Når", verdi: "4.–6. desember 2026" },
     { etikett: "Hvor", verdi: "Beitostølen skistadion" },
-    { etikett: "Påmelding", verdi: "Stengt" },
+    { etikett: "Status", verdi: "Samlingen er i gang!" },
     { etikett: "Overnatting", verdi: "Knuts Hyttegrend" }
   ],
 
