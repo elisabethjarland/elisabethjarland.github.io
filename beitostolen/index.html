@@ -47,30 +47,16 @@
   <!-- MENY -->
   <nav class="sticky top-0 z-20 border-b border-navy-100 bg-white/95 backdrop-blur">
     <div class="mx-auto flex max-w-4xl gap-1 overflow-x-auto px-2 py-2 text-sm font-semibold">
-      <a href="#pris" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Pris</a>
       <a href="#program" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Program</a>
       <a href="#hytter" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Hytter</a>
       <a href="#logistikk" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Mat og reise</a>
       <a href="#pakkeliste" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Pakkeliste</a>
       <a href="#faq" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Spørsmål</a>
+      <a href="#pris" class="whitespace-nowrap rounded-full px-3 py-1.5 hover:bg-navy-50">Pris</a>
     </div>
   </nav>
 
   <main class="mx-auto max-w-4xl space-y-12 px-4 py-8">
-
-    <!-- PRIS OG PÅMELDING (styres fra data.js -> påmelding) -->
-    <section id="pris">
-      <h2 class="text-2xl font-bold">Pris og påmelding</h2>
-      <div class="mt-3 rounded-xl border-2 border-signal bg-signal-light p-4 text-navy-950" id="pamstatus"></div>
-      <div class="mt-4 grid gap-3 sm:grid-cols-3" id="priser"></div>
-      <p class="mt-3 text-sm text-navy-800/80" id="inkludert"></p>
-      <div class="mt-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-navy-100">
-        <div class="text-sm font-semibold">Betaling med Vipps</div>
-        <div class="mt-1 text-3xl font-extrabold tabular-nums" id="vipps"></div>
-        <div class="mt-1 text-sm text-navy-800/80">Merk betalingen med: <strong id="merking"></strong></div>
-      </div>
-      <p class="mt-4 rounded-2xl bg-navy-100 p-4 text-sm text-navy-950" id="stotte"></p>
-    </section>
 
     <!-- SPORTSPROGRAM -->
     <section id="program">
@@ -124,6 +110,20 @@
     <section id="faq">
       <h2 class="text-2xl font-bold">Spørsmål og svar</h2>
       <div class="mt-4 space-y-2" id="faqliste"></div>
+    </section>
+
+    <!-- PRIS OG PÅMELDING (styres fra data.js -> påmelding) -->
+    <section id="pris">
+      <h2 class="text-2xl font-bold">Pris og påmelding</h2>
+      <div class="mt-3 rounded-xl border-2 border-signal bg-signal-light p-4 text-navy-950" id="pamstatus"></div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3" id="priser"></div>
+      <p class="mt-3 text-sm text-navy-800/80" id="inkludert"></p>
+      <div class="mt-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-navy-100">
+        <div class="text-sm font-semibold">Betaling med Vipps</div>
+        <div class="mt-1 text-3xl font-extrabold tabular-nums" id="vipps"></div>
+        <div class="mt-1 text-sm text-navy-800/80">Merk betalingen med: <strong id="merking"></strong></div>
+      </div>
+      <p class="mt-4 rounded-2xl bg-navy-100 p-4 text-sm text-navy-950" id="stotte"></p>
     </section>
   </main>
 
