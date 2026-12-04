@@ -15,7 +15,7 @@ window.SAMLING = {
   datoTekst: "Fredag 4. – søndag 6. desember 2026",
   startDato: "2026-12-04", // fredagen – brukes til å åpne riktig dag i programmet
   sted: "Beitostølen skistadion",
-  sistOppdatert: "28.10.2026",
+  sistOppdatert: "04.12.2026",
 
   // ---------- LIVE VARSEL ----------
   // Sett aktiv: true for å vise varselet øverst.
@@ -23,10 +23,10 @@ window.SAMLING = {
   // ellers vises det ikke for dem som har lukket det forrige.
   varsel: {
     aktiv: true,
-    id: "2026-11-18-stengt",
-    nivå: "info", // "info" (blå) eller "viktig" (oransje)
-    tittel: "Påmeldingen er stengt",
-    tekst: "Takk til alle som har meldt seg på! Hyttefordelingen kommer i Spond. Ikke betal uten avtale med Lissie."
+    id: "2026-12-04-i-gang",
+    nivå: "viktig", // "info" (blå) eller "viktig" (oransje)
+    tittel: "Samlingen er i gang – hjertelig velkommen til Beitostølen",
+    tekst: "Vi gleder oss til en flott helg med hele TRY-familien ❄️⛷️ All informasjon underveis kommer i Spond-arrangementet – følg med der."
   },
 
   // ---------- NØKKELINFO (kortene under toppen) ----------
